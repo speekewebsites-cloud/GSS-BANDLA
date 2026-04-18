@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSS BANDLA</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        background: #0d47a1;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .nav-links a {
+        color: white;
+        margin: 8px;
+        padding: 8px 12px;
+        text-decoration: none;
+        background: #1565c0;
+        border-radius: 5px;
+    }
+
+    .nav-links a:hover {
+        background: #1e88e5;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background: url('https://picsum.photos/1200/400') no-repeat center/cover;
+        color: white;
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    /* SECTION */
+    section {
+        padding: 40px;
+        text-align: center;
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 250px;
+        padding: 20px;
+        background: #f5f5f5;
+        border-radius: 10px;
+    }
+
+    /* GALLERY */
+    .gallery img {
+        width: 200px;
+        margin: 10px;
+        border-radius: 10px;
+    }
+
+    /* CONTACT */
+    .contact input, .contact textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px;
+    }
+
+    .contact button {
+        padding: 10px 20px;
+        background: #0d47a1;
+        color: white;
+        border: none;
+        border-radius: 5px;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #0d47a1;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">GSS BANDLA</div>
+    <div class="nav-links">
+        <a href="signup.html" target="_blank">Sign Up</a>
+        <a href="login.html" target="_blank">Login</a>
+        <a href="service.html" target="_blank">Service</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1> <B>WELCOME TO GSS BANDLA</B> </h1>
+    <p> <H2>Best Education for Bright Future</H2> </p>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <div style="
+    text-align:center;
+    background:#0d47a1;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    width: fit-content;
+    margin: 0 auto 20px auto;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'"
+>
+    APPLICATION FOR LEAVES
+</div>
+  
+  
+    <div style="text-align:center;">
+    
+    <a href="https://forms.gle/VwJxfgN8ur2j58A49" target="_blank"
+    style="color:white; padding:8px 12px; background:#e53935; border-radius:5px; text-decoration:none; margin:5px;">
+        SICK LEAVE
+    </a>
+
+    <a href="YOUR_SECOND_FORM_LINK" target="_blank"
+    style="color:white; padding:8px 12px; background:#e53935; border-radius:5px; text-decoration:none; margin:5px;">
+        URGENT PEACE OF WORK
+    </a>
+      
+<a href="YOUR_SECOND_FORM_LINK" target="_blank"
+    style="color:white; padding:8px 12px; background:#e53935; border-radius:5px; text-decoration:none; margin:5px;
+  "
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'"
+>
+        MARRAGE LEAVE
+</a>   
+
+</div>
+
+<!-- SERVICES -->
+<section>
+    <h2>Our Services</h2>
+    <div class="cards">
+        <div class="card">📚 Quality Education</div>
+        <div class="card">🏫 Smart Classes</div>
+        <div class="card">⚽ Sports Activities</div>
+    </div>
+</section>
+
+<!-- BLOG -->
+<section>
+    <h2>Latest Blog</h2>
+    <div class="cards">
+        <div class="card">Annual Function Highlights</div>
+        <div class="card">Top Students of the Year</div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <h2>Gallery</h2>
+    <img src="https://picsum.photos/200?1">
+    <img src="https://picsum.photos/200?2">
+    <img src="https://picsum.photos/200?3">
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Message"></textarea><br>
+    <button>Send</button>
+  <script id="jspro1">
+
+// Sab buttons select karo
+const buttons = document.querySelectorAll("section a");
+
+// Har button pe event lagao
+buttons.forEach(btn => {
+
+    // Click effect
+    btn.addEventListener("click", function(e) {
+        alert("Opening Leave Form... 📄");
+
+        // Click animation
+        btn.style.transform = "scale(0.9)";
+        setTimeout(() => {
+            btn.style.transform = "scale(1)";
+        }, 150);
+    });
+
+    // Hover effect
+    btn.addEventListener("mouseover", function() {
+        btn.style.transform = "scale(1.1)";
+        btn.style.transition = "0.3s";
+    });
+
+    btn.addEventListener("mouseout", function() {
+        btn.style.transform = "scale(1)";
+    });
+
+});
+
+</script>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My School | All Rights Reserved</p>
+</footer>
